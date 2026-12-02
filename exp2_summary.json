@@ -1,0 +1,62 @@
+{
+  "1": {
+    "workers": 1,
+    "total_requests": 50,
+    "success_count": 0,
+    "error_count": 50,
+    "elapsed_sec": 0.0051,
+    "throughput_rps": 0.0,
+    "mean_ms": 0.0,
+    "median_ms": 0.0,
+    "p95_ms": 0.0,
+    "std_dev_ms": 0.0
+  },
+  "5": {
+    "workers": 5,
+    "total_requests": 50,
+    "success_count": 0,
+    "error_count": 50,
+    "elapsed_sec": 0.0056,
+    "throughput_rps": 0.0,
+    "mean_ms": 0.0,
+    "median_ms": 0.0,
+    "p95_ms": 0.0,
+    "std_dev_ms": 0.0
+  },
+  "10": {
+    "workers": 10,
+    "total_requests": 50,
+    "success_count": 0,
+    "error_count": 50,
+    "elapsed_sec": 0.0066,
+    "throughput_rps": 0.0,
+    "mean_ms": 0.0,
+    "median_ms": 0.0,
+    "p95_ms": 0.0,
+    "std_dev_ms": 0.0
+  },
+  "25": {
+    "workers": 25,
+    "total_requests": 50,
+    "success_count": 0,
+    "error_count": 50,
+    "elapsed_sec": 0.0071,
+    "throughput_rps": 0.0,
+    "mean_ms": 0.0,
+    "median_ms": 0.0,
+    "p95_ms": 0.0,
+    "std_dev_ms": 0.0
+  },
+  "50": {
+    "workers": 50,
+    "total_requests": 50,
+    "success_count": 0,
+    "error_count": 50,
+    "elapsed_sec": 0.0086,
+    "throughput_rps": 0.0,
+    "mean_ms": 0.0,
+    "median_ms": 0.0,
+    "p95_ms": 0.0,
+    "std_dev_ms": 0.0
+  }
+}
