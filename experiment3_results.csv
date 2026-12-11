@@ -1,3 +1,0 @@
-Payload Type,Payload Size (bytes),Original Header Bytes,Authenticated Header Bytes,Extra Header Bytes,Bandwidth Overhead (%),Average Hash Time (ms),Average Proxy Request Time (ms)
-SMALL 1 KB HTML PAYLOAD,1024,128,208,80,7.8125,0.004971341,0.5615042254794389
-LARGE 100 KB HTML RESPONSE,102400,130,210,80,0.078125,0.044972282999999995,0.8475537411868572
