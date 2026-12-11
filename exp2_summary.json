@@ -1,0 +1,74 @@
+{
+  "1": {
+    "workers": 1,
+    "total_requests": 50,
+    "success_count": 50,
+    "error_count": 0,
+    "elapsed_sec": 1.1798,
+    "throughput_rps": 42.38,
+    "mean_ms": 23.362,
+    "median_ms": 24.728,
+    "p95_ms": 28.199,
+    "std_dev_ms": 4.086
+  },
+  "5": {
+    "workers": 5,
+    "total_requests": 50,
+    "success_count": 50,
+    "error_count": 0,
+    "elapsed_sec": 0.2826,
+    "throughput_rps": 176.92,
+    "mean_ms": 27.127,
+    "median_ms": 25.64,
+    "p95_ms": 54.661,
+    "std_dev_ms": 9.819
+  },
+  "10": {
+    "workers": 10,
+    "total_requests": 50,
+    "success_count": 50,
+    "error_count": 0,
+    "elapsed_sec": 0.1368,
+    "throughput_rps": 365.57,
+    "mean_ms": 23.827,
+    "median_ms": 23.348,
+    "p95_ms": 31.077,
+    "std_dev_ms": 3.705
+  },
+  "25": {
+    "workers": 25,
+    "total_requests": 50,
+    "success_count": 23,
+    "error_count": 27,
+    "elapsed_sec": 0.078,
+    "throughput_rps": 294.8,
+    "mean_ms": 28.211,
+    "median_ms": 27.657,
+    "p95_ms": 35.223,
+    "std_dev_ms": 4.573
+  },
+  "50": {
+    "workers": 50,
+    "total_requests": 50,
+    "success_count": 5,
+    "error_count": 45,
+    "elapsed_sec": 0.0787,
+    "throughput_rps": 63.5,
+    "mean_ms": 33.262,
+    "median_ms": 36.888,
+    "p95_ms": 42.987,
+    "std_dev_ms": 9.845
+  },
+  "100": {
+    "workers": 100,
+    "total_requests": 50,
+    "success_count": 4,
+    "error_count": 46,
+    "elapsed_sec": 0.0845,
+    "throughput_rps": 47.31,
+    "mean_ms": 32.762,
+    "median_ms": 33.42,
+    "p95_ms": 38.964,
+    "std_dev_ms": 5.935
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "Direct": {
+    "count": 50,
+    "mean_ms": 25.425,
+    "median_ms": 25.596,
+    "p95_ms": 27.911,
+    "std_dev_ms": 12.302
+  },
+  "Cache_Miss": {
+    "count": 50,
+    "mean_ms": 25.605,
+    "median_ms": 26.088,
+    "p95_ms": 28.175,
+    "std_dev_ms": 2.372
+  },
+  "Fresh_Hit": {
+    "count": 50,
+    "mean_ms": 23.305,
+    "median_ms": 24.998,
+    "p95_ms": 27.046,
+    "std_dev_ms": 3.241
+  },
+  "Stale_Hit": {
+    "count": 50,
+    "mean_ms": 23.349,
+    "median_ms": 24.295,
+    "p95_ms": 27.246,
+    "std_dev_ms": 3.108
+  }
+}
